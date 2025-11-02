@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MyClassLibrary", "ClassLibr
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleApp", "ConsoleApp\ConsoleApp.csproj", "{38DB77AA-FFEC-4112-A2B6-5C198A97DE28}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindMyFile", "FindMyFile\FindMyFile.csproj", "{45439211-717B-4040-B16A-82316BEC4C36}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{38DB77AA-FFEC-4112-A2B6-5C198A97DE28}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{38DB77AA-FFEC-4112-A2B6-5C198A97DE28}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{38DB77AA-FFEC-4112-A2B6-5C198A97DE28}.Release|Any CPU.Build.0 = Release|Any CPU
+		{45439211-717B-4040-B16A-82316BEC4C36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45439211-717B-4040-B16A-82316BEC4C36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45439211-717B-4040-B16A-82316BEC4C36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45439211-717B-4040-B16A-82316BEC4C36}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

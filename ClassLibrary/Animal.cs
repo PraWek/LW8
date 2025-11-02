@@ -1,10 +1,15 @@
 using System;
+using System.Xml.Serialization;
 
 namespace MyClassLibrary
 {
     /// <summary>
     /// абстрактный базовый класс для животных
     /// </summary>
+    [Serializable]
+    [XmlInclude(typeof(Cow))]
+    [XmlInclude(typeof(Lion))]
+    [XmlInclude(typeof(Pig))]
     [Comment("базовый абстрактный класс Animal")]
     public abstract class Animal
     {
@@ -20,10 +25,13 @@ namespace MyClassLibrary
         /// <summary>классификация животного</summary>
         public eClassificationAnimal Classification { get; init; }
 
+        /// <summary>конструктор без параметров для XML-сериализации</summary>
+        protected Animal() { }
+
         /// <summary>создаёт экземпляр животного</summary>
         /// <param name="name">имя</param>
-        /// <param name="country">страна</param>
-        /// <param name="classification">классификация</param>
+        /// <param name="country">страна происхождения</param>
+        /// <param name="classification">классификация животного</param>
         protected Animal(string name, string country, eClassificationAnimal classification)
         {
             Name = name;
@@ -33,17 +41,23 @@ namespace MyClassLibrary
         }
 
         /// <summary>разбирает объект на составляющие</summary>
-        public void Deconstruct(out string name, out string country) { name = Name; country = Country; }
+        /// <param name="name">имя животного</param>
+        /// <param name="country">страна происхождения</param>
+        public void Deconstruct(out string name, out string country)
+        {
+            name = Name;
+            country = Country;
+        }
 
         /// <summary>возвращает классификацию животного</summary>
         /// <returns>значение перечисления eClassificationAnimal</returns>
         public eClassificationAnimal GetClassificationAnimal() => Classification;
 
-        /// <summary>возвращает любимую еду</summary>
+        /// <summary>возвращает любимую еду животного</summary>
         /// <returns>значение перечисления eFavoriteFood</returns>
         public abstract eFavoriteFood GetFavouriteFood();
 
-        /// <summary>произносит приветствие</summary>
+        /// <summary>произносит приветствие животного</summary>
         public abstract void SayHello();
     }
 }

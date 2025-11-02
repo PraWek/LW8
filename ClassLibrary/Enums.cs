@@ -7,8 +7,10 @@ namespace MyClassLibrary
     {
         /// <summary>растительноядные</summary>
         Herbivores,
+
         /// <summary>плотоядные</summary>
         Carnivores,
+
         /// <summary>всеядные</summary>
         Omnivores
     }
@@ -20,8 +22,10 @@ namespace MyClassLibrary
     {
         /// <summary>мясо</summary>
         Meat,
+
         /// <summary>растения</summary>
         Plants,
+
         /// <summary>всё подряд</summary>
         Everything
     }
